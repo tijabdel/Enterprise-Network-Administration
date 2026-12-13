@@ -10,7 +10,7 @@ It was completed as part of the Network Administration course at ENSA Tangier, a
 
 ## 🏗️ Network Topology
 
-![Enterprise Network Topology](Enterprise-Network-Administration/screenshots/1.jpg)
+![Enterprise Network Topology](screenshots/1.jpg)
 
 ## ⚙️ Key Features
 
@@ -105,13 +105,13 @@ Enterprise-Network-Administration/
 
 ## 📚 Project Documentation
 
-![Screenshot 2](Enterprise-Network-Administration/screenshots/2.jpg)
+![Screenshot 2](screenshots/2.jpg)
 
-![Screenshot 3](Enterprise-Network-Administration/screenshots/3.jpg)
+![Screenshot 3](screenshots/3.jpg)
 
-![Screenshot 4](Enterprise-Network-Administration/screenshots/4.jpg)
+![Screenshot 4](screenshots/4.jpg)
 
-![Screenshot 5](Enterprise-Network-Administration/screenshots/5.jpg)
+![Screenshot 5](screenshots/5.jpg)
 
 ## 🎯 Skills Developed
 
