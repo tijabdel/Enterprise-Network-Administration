@@ -10,7 +10,7 @@ It was completed as part of the Network Administration course at ENSA Tangier, a
 
 ## 🏗️ Network Topology
 
-![Enterprise-Network-Topology](screenshots/1.jpg)
+![Enterprise Network Topology](screenshots/1.jpg)
 
 ## ⚙️ Key Features
 
