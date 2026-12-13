@@ -105,9 +105,13 @@ Enterprise-Network-Administration/
 
 ## 📚 Project Documentation
 
-- [Project Report](documentation/project-report.pdf)
-- [Cisco Packet Tracer Topology](topology/enterprise-network.pkt)
-- [Network Configurations](configurations/)
+![Screenshot 2](screenshots/2.jpg)
+
+![Screenshot 3](screenshots/3.jpg)
+
+![Screenshot 4](screenshots/4.jpg)
+
+![Screenshot 5](screenshots/5.jpg)
 
 ## 🎯 Skills Developed
 
